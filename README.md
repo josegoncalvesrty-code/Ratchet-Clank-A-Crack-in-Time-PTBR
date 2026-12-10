@@ -33,7 +33,7 @@ Tradução completa de fã para **português brasileiro** de *Ratchet & Clank: A
    - **RACiT:** copie também o `global_cached.psarc` para `data/dev_hdd0/game/BCUS98124/USRDIR/packed/game` e apague a pasta `game/cache/BCUS98124` (o jogo recria o cache já traduzido).
 5. No jogo, confira em Opções se as **LEGENDAS** estão **LIGADAS**. Bom jogo!
 
-📥 **Download:** [Google Drive — pacote completo](https://drive.google.com/drive/folders/1irXdetfvsHkccN7XuezPg2XqdpaPwERk) — ou pela aba **Releases** deste repositório: são 6 arquivos ZIP (`01-texto-principal`, `02-fases-parte1`, `03-fases-parte2`, `04-fases-parte3`, `05-fases-parte4` e `06-filmes`); baixe **todos** e extraia **na mesma pasta**, um por cima do outro, para montar a estrutura completa.
+📥 **Download:** [Google Drive — pacote completo](https://drive.google.com/drive/folders/1irXdetfvsHkccN7XuezPg2XqdpaPwERk) — ou pela aba **Releases** deste repositório: são 10 arquivos ZIP (`01-texto-principal`, `02` a `09` com as fases em 8 partes, e `10-filmes`); baixe **todos** e extraia **na mesma pasta**, um por cima do outro, para montar a estrutura completa.
 
 ## Observações
 
