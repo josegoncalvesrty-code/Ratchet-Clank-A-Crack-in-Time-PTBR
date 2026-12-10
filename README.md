@@ -35,6 +35,8 @@ Tradução completa de fã para **português brasileiro** de *Ratchet & Clank: A
 
 📥 **Download:** [Google Drive — pacote completo](https://drive.google.com/drive/folders/1irXdetfvsHkccN7XuezPg2XqdpaPwERk) — ou pela aba **Releases** deste repositório: são 10 arquivos ZIP (`01-texto-principal`, `02` a `09` com as fases em 8 partes, e `10-filmes`); baixe **todos** e extraia **na mesma pasta**, um por cima do outro, para montar a estrutura completa.
 
+Também disponível no **Internet Archive**: https://archive.org/details/ratchet-clank-a-crack-in-time-traducao-ptbr
+
 ## Observações
 
 - Tradução feita a partir do texto original em inglês. Nomes próprios (Ratchet, Clank, Dr. Nefarious, nomes de armas e planetas) foram mantidos, como no original.
