@@ -17,7 +17,7 @@ Tradução completa de fã para **português brasileiro** de *Ratchet & Clank: A
 
 ## Compatibilidade
 
-- Jogo: **Ratchet & Clank: A Crack in Time (PS3) — disco americano BCUS98124 v1.00**
+- Jogo: **Ratchet & Clank: A Crack in Time (PS3) — disco americano BCUS98124** (funciona na v1.00 e também com a atualização do jogo instalada)
 - Formas de jogar no PC:
   - **RACiT** (port nativo de fã) — testado e confirmado ✅
   - **RPCS3** (emulador) — passos de instalação incluídos; o teste completo com a tradução ainda não foi feito
