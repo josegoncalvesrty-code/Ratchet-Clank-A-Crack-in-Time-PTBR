@@ -57,3 +57,12 @@ Projeto de fã, sem fins lucrativos e sem vínculo com as empresas. *Ratchet & C
 ## English summary
 
 Complete Brazilian Portuguese fan translation of *Ratchet & Clank: A Crack in Time* (PS3, US disc BCUS98124): menus, missions, item descriptions, level texts, and subtitles for all real-time cutscenes and all 45 pre-rendered movies. Tested and confirmed on PC via the **RACiT** fan port; **RPCS3** emulator install steps are included, but an end-to-end test with the translation there is still pending. No game files are included beyond the translated texts — you need your own copy of the game. Installation instructions are in the `LEIA-ME.txt` inside the download package (link above).
+
+## Não sabe instalar? Peça ajuda a uma IA
+
+Se você não tem costume com GitHub ou com instalar traduções, uma IA pode te guiar passo a passo. Copie o texto abaixo e cole numa IA (ChatGPT, Gemini, Muse etc.):
+
+```text
+Me ajuda a instalar a tradução PT-BR de Ratchet & Clank: A Crack in Time deste projeto: https://github.com/josegoncalvesrty-code/Ratchet-Clank-A-Crack-in-Time-PTBR
+Explique em português simples, um passo de cada vez, e espere eu confirmar cada passo antes de passar pro próximo. Se eu mandar uma foto ou uma mensagem de erro, me diga o que fazer.
+```
